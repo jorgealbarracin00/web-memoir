@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://memoir.gamadynamics.com/sitemap.xml
+Sitemap: https://memoir.gamadynamics.com.au/sitemap.xml

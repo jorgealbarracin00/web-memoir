@@ -1,7 +1,7 @@
 export const siteConfig = {
   productName: 'Memoir',
   companyName: 'Jorge Albarracin, operating as GAMA Dynamics',
-  websiteUrl: 'https://memoir.gamadynamics.com',
+  websiteUrl: 'https://memoir.gamadynamics.com.au',
   appStoreUrl: null as string | null,
   privacyEmail: 'jorge.albarracin@gamadynamics.com.au',
   supportEmail: 'jorge.albarracin@gamadynamics.com.au',
